@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor de Notación</title>
+    <style>
+        /* Estilos básicos para la presentación */
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        input[type="text"] { width: 100%; padding: 10px; margin-bottom: 20px; font-size: 1.1em; }
+        button { padding: 10px 20px; font-size: 1em; cursor: pointer; }
+        pre { background-color: #f4f4f4; padding: 15px; border: 1px solid #ddd; font-size: 1.1em; white-space: pre-wrap; }
+        .resultado { margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <h1>Conversor de Notación (Infija, Prefija, Postfija)</h1>
+
+    <p>Ingresa la operación matemática (ejemplo: 2 * (2 / 4)):</p>
+    <input type="text" id="operacionInput" value="2 * (2 / 4)">
+    <button onclick="procesarOperacion()">Convertir y Medir</button>
+
+    <div class="resultado">
+        <pre id="resultadoOutput">Aquí se mostrarán los resultados...</pre>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
